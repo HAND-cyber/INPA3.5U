@@ -1,6 +1,6 @@
 streamlit
 numpy
-opencv-python
-matplotlib
+opencv-python-headless
 plotly
 pandas
+requests
